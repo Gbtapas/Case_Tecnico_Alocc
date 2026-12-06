@@ -264,7 +264,7 @@ export const TIPOS_DEMANDA_CONFIG: Record<TipoDemandaCodigo, TipoDemandaConfig> 
     nivelRisco: 'Baixo',
     valorObrigatorio: false,
     anexoObrigatorio: false,
-    labelAnexo: 'Documento de apoio (opcional)',
+    labelAnexo: 'Documento de apoio',
     camposEspecificos: [
       {
         chave: 'tema_juridico',
